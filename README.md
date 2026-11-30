@@ -83,9 +83,7 @@ That's it! Enjoy playing the game.
 
 ## 🌐 Live Demo
 
-Coming Soon!
-
-*(Add your GitHub Pages deployment link here once the game is published.)*
+(https://khushichaubey-493.github.io/Snake-Game/)
 
 ## 🔮 Future Improvements
 
